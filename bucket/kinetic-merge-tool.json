@@ -1,11 +1,11 @@
 {
-    "version": "1.26.4",
+    "version": "1.27.0",
     "description": "Merge a heavily refactored codebase and stay sane.",
     "homepage": "https://github.com/sageserpent-open/kineticMerge",
     "license": "MIT",
-    "url": "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.26.4/kinetic-merge-tool-1.26.4-windows-x86_64.zip",
-    "hash": "sha256:41cf306421c985ec09063d8e193918aa2638638aa4d67f8bb20085c48248335c",
-    "extract_dir": "kinetic-merge-tool-1.26.4-windows-x86_64",
+    "url": "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.0/kinetic-merge-tool-1.27.0-windows-x86_64.zip",
+    "hash": "sha256:44077fc4721dde9180e75351b1f3d7dca5c55836ed8631d9078df272d313eedb",
+    "extract_dir": "kinetic-merge-tool-1.27.0-windows-x86_64",
     "env_add_path": "bin",
     "checkver": {
         "url": "https://github.com/sageserpent-open/kineticMerge/releases/latest",
