@@ -1,11 +1,11 @@
 {
-    "version": "1.27.0",
+    "version": "1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21",
     "description": "Merge a heavily refactored codebase and stay sane.",
     "homepage": "https://github.com/sageserpent-open/kineticMerge",
     "license": "MIT",
-    "url": "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.0/kinetic-merge-tool-1.27.0-windows-x86_64.zip",
-    "hash": "sha256:44077fc4721dde9180e75351b1f3d7dca5c55836ed8631d9078df272d313eedb",
-    "extract_dir": "kinetic-merge-tool-1.27.0-windows-x86_64",
+    "url": "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21/kinetic-merge-tool-1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21-windows-x86_64.zip",
+    "hash": "sha256:4f4d1040d83d207b88db9cfe1df579ab0c9face7e7e04f3e6fa0c2700681316f",
+    "extract_dir": "kinetic-merge-tool-1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21-windows-x86_64",
     "env_add_path": "bin",
     "checkver": {
         "url": "https://github.com/sageserpent-open/kineticMerge/releases/latest",
